@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: tds-ga2-api
+    runtime: docker
+    plan: free
+    autoDeploy: true
+    healthCheckPath: /healthz
